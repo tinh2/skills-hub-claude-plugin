@@ -1,0 +1,7 @@
+{
+  "name": "skills-hub",
+  "owner": { "name": "Team Bearie LLC", "url": "https://skills-hub.ai" },
+  "plugins": [
+    { "name": "skills-hub", "source": "./", "description": "Search, inspect, and install AI coding skills from skills-hub.ai." }
+  ]
+}

@@ -4,15 +4,18 @@ Search, inspect, and install AI coding skills from [skills-hub.ai](https://skill
 
 ## Install
 
+In Claude Code, add this repo as a marketplace, then install:
+
 ```
-/plugin install skills-hub@claude-community
+/plugin marketplace add tinh2/skills-hub-claude-plugin
+/plugin install skills-hub@skills-hub
 ```
 
-Or add the community marketplace from your shell first:
+Or from your shell:
 
 ```bash
-claude plugin marketplace add anthropics/claude-plugins-community
-claude plugin install skills-hub@claude-community
+claude plugin marketplace add tinh2/skills-hub-claude-plugin
+claude plugin install skills-hub@skills-hub
 ```
 
 ### Any agent with the skills CLI or GitHub CLI
